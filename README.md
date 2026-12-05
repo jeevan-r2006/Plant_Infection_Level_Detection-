@@ -240,4 +240,5 @@ This application is an educational and engineering prototype for Intelligent Pes
 - Consult certified local agronomic extension agents and accredited plant pathology diagnostic laboratories.
 - Strictly adhere to approved product label instructions, pre-harvest intervals (PHI), protective equipment protocols, and environmental safety regulations.
 #   P l a n t _ I n f e c t i o n _ D i s e a s e _ D e t e c t i o n  
+ #   P l a n t _ I n f e c t i o n _ D i s e a s e _ D e t e c t i o n  
  
