@@ -1,0 +1,29 @@
+================================================================
+Intelligent Pesticide Sprinkling Based on Plant Infection Report
+================================================================
+
+Parameter,Value,Unit / Description
+Report Generated,2026-12-08 13:57:09,Local Time
+Image Source,Early Blight Specimen,Filename
+
+--- Leaf Area Metrics ---,,
+Total Leaf Area,102832,Pixels
+Infected Area,57690,Pixels
+Healthy Area,45142,Pixels
+Infection Percentage,56.1%,% of Total Leaf Area
+Healthy Percentage,43.9%,% of Total Leaf Area
+Detected Lesion Clusters,13,Patches
+
+--- Severity Classification ---,,
+Severity Category,Severe Infection,Foliar Disease Tier
+Action Recommendation,High Priority Localized Intervention / Pruning,Agronomic Protocol
+Pesticide Spray Required,YES,Decision
+
+--- Precision Spraying Efficiency ---,,
+Targeted Active Nozzles,38,Nozzles ON
+Inactive / Idle Nozzles,0,Nozzles OFF (Saved)
+Pesticide Saved vs Blanket Spray,0.0%,Chemical Reduction
+
+Detailed Advice,Early Blight (Alternaria solani): Severe foliar necrosis/blight (56.1%). Extensive infected leaf tissue. Execute targeted treatment; consider quarantining or selectively pruning heavily damaged foliage.,
+
+DISCLAIMER: Demonstration prototype only. Follow official product labels and agronomist guidance.

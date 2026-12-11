@@ -1,0 +1,291 @@
+{
+    "num_healthy_images": 8,
+    "num_diseased_images": 10,
+    "num_overlap_pairs": 6,
+    "summary": {
+        "baseline": {
+            "healthy_normal_fp_pct": 7.15,
+            "healthy_normal_nozzles": 19.5,
+            "healthy_shadow_fp_pct": 23.51,
+            "healthy_shadow_nozzles": 34.0,
+            "healthy_lowlight_fp_pct": 10.69,
+            "healthy_lowlight_nozzles": 29.38,
+            "soil_leaf_iou_pct": 44.41,
+            "soil_healthy_fp_pct": 100.0,
+            "soil_healthy_nozzles": 64.0,
+            "overlap_leaf_iou_pct": 99.22,
+            "overlap_healthy_fp_pct": 6.02,
+            "overlap_nozzles": 25.17,
+            "diseased_shadow_mae_pct": 31.66,
+            "mean_time_ms": 57.16
+        },
+        "alt_a": {
+            "healthy_normal_fp_pct": 0.55,
+            "healthy_normal_nozzles": 2.88,
+            "healthy_shadow_fp_pct": 0.01,
+            "healthy_shadow_nozzles": 0.25,
+            "healthy_lowlight_fp_pct": 0.04,
+            "healthy_lowlight_nozzles": 0.75,
+            "soil_leaf_iou_pct": 95.43,
+            "soil_healthy_fp_pct": 2.34,
+            "soil_healthy_nozzles": 13.75,
+            "overlap_leaf_iou_pct": 97.13,
+            "overlap_healthy_fp_pct": 0.35,
+            "overlap_nozzles": 2.83,
+            "diseased_shadow_mae_pct": 3.44,
+            "mean_time_ms": 51.19
+        },
+        "alt_b": {
+            "healthy_normal_fp_pct": 0.43,
+            "healthy_normal_nozzles": 3.38,
+            "healthy_shadow_fp_pct": 0.06,
+            "healthy_shadow_nozzles": 1.0,
+            "healthy_lowlight_fp_pct": 0.07,
+            "healthy_lowlight_nozzles": 1.0,
+            "soil_leaf_iou_pct": 93.84,
+            "soil_healthy_fp_pct": 0.65,
+            "soil_healthy_nozzles": 4.75,
+            "overlap_leaf_iou_pct": 92.53,
+            "overlap_healthy_fp_pct": 0.43,
+            "overlap_nozzles": 3.67,
+            "diseased_shadow_mae_pct": 1.93,
+            "mean_time_ms": 223.96
+        }
+    },
+    "synthetic_shadow_benchmarks": {
+        "Mild (GT 4.14%)": {
+            "baseline": {
+                "clean_pct": 4.14,
+                "shadow_pct": 39.74,
+                "clean_nozzles": 4,
+                "shadow_nozzles": 15,
+                "clean_saved": 76.5,
+                "shadow_saved": 16.7
+            },
+            "alt_a": {
+                "clean_pct": 3.84,
+                "shadow_pct": 3.57,
+                "clean_nozzles": 4,
+                "shadow_nozzles": 3,
+                "clean_saved": 76.5,
+                "shadow_saved": 82.4
+            },
+            "alt_b": {
+                "clean_pct": 4.25,
+                "shadow_pct": 4.29,
+                "clean_nozzles": 4,
+                "shadow_nozzles": 4,
+                "clean_saved": 76.5,
+                "shadow_saved": 76.5
+            }
+        },
+        "Moderate (GT 20.28%)": {
+            "baseline": {
+                "clean_pct": 20.28,
+                "shadow_pct": 48.37,
+                "clean_nozzles": 8,
+                "shadow_nozzles": 16,
+                "clean_saved": 52.9,
+                "shadow_saved": 11.1
+            },
+            "alt_a": {
+                "clean_pct": 19.68,
+                "shadow_pct": 19.44,
+                "clean_nozzles": 8,
+                "shadow_nozzles": 7,
+                "clean_saved": 52.9,
+                "shadow_saved": 58.8
+            },
+            "alt_b": {
+                "clean_pct": 21.49,
+                "shadow_pct": 13.62,
+                "clean_nozzles": 8,
+                "shadow_nozzles": 6,
+                "clean_saved": 52.9,
+                "shadow_saved": 62.5
+            }
+        }
+    },
+    "per_sample_healthy": [
+        {
+            "image": "tomato___healthy.jpg",
+            "base_shadow_fp": 46.6,
+            "alta_shadow_fp": 0.06,
+            "altb_shadow_fp": 0.36,
+            "base_soil_iou": 42.31,
+            "alta_soil_iou": 94.4,
+            "altb_soil_iou": 92.57,
+            "base_soil_fp": 100.0,
+            "altb_soil_fp": 0.54
+        },
+        {
+            "image": "tomato_healthy_1.jpg",
+            "base_shadow_fp": 27.67,
+            "alta_shadow_fp": 0.0,
+            "altb_shadow_fp": 0.0,
+            "base_soil_iou": 44.22,
+            "alta_soil_iou": 97.47,
+            "altb_soil_iou": 97.63,
+            "base_soil_fp": 100.0,
+            "altb_soil_fp": 0.08
+        },
+        {
+            "image": "tomato_healthy_2.jpg",
+            "base_shadow_fp": 10.12,
+            "alta_shadow_fp": 0.0,
+            "altb_shadow_fp": 0.0,
+            "base_soil_iou": 36.87,
+            "alta_soil_iou": 96.02,
+            "altb_soil_iou": 95.46,
+            "base_soil_fp": 100.0,
+            "altb_soil_fp": 0.0
+        },
+        {
+            "image": "tomato_healthy_3.jpg",
+            "base_shadow_fp": 22.01,
+            "alta_shadow_fp": 0.0,
+            "altb_shadow_fp": 0.0,
+            "base_soil_iou": 46.49,
+            "alta_soil_iou": 96.98,
+            "altb_soil_iou": 96.45,
+            "base_soil_fp": 100.0,
+            "altb_soil_fp": 0.0
+        },
+        {
+            "image": "Tomato___healthy_1.jpg",
+            "base_shadow_fp": 23.71,
+            "alta_shadow_fp": 0.0,
+            "altb_shadow_fp": 0.05,
+            "base_soil_iou": 50.89,
+            "alta_soil_iou": 92.33,
+            "altb_soil_iou": 87.48,
+            "base_soil_fp": 100.0,
+            "altb_soil_fp": 4.26
+        },
+        {
+            "image": "Tomato___healthy_2.jpg",
+            "base_shadow_fp": 27.67,
+            "alta_shadow_fp": 0.0,
+            "altb_shadow_fp": 0.0,
+            "base_soil_iou": 44.22,
+            "alta_soil_iou": 96.76,
+            "altb_soil_iou": 97.46,
+            "base_soil_fp": 100.0,
+            "altb_soil_fp": 0.0
+        },
+        {
+            "image": "Tomato___healthy_3.jpg",
+            "base_shadow_fp": 12.44,
+            "alta_shadow_fp": 0.0,
+            "altb_shadow_fp": 0.09,
+            "base_soil_iou": 45.09,
+            "alta_soil_iou": 92.75,
+            "altb_soil_iou": 87.44,
+            "base_soil_fp": 100.0,
+            "altb_soil_fp": 0.24
+        },
+        {
+            "image": "Tomato___healthy_4.jpg",
+            "base_shadow_fp": 17.87,
+            "alta_shadow_fp": 0.0,
+            "altb_shadow_fp": 0.0,
+            "base_soil_iou": 45.21,
+            "alta_soil_iou": 96.72,
+            "altb_soil_iou": 96.26,
+            "base_soil_fp": 100.0,
+            "altb_soil_fp": 0.1
+        }
+    ],
+    "per_sample_diseased": [
+        {
+            "image": "Tomato___Early_blight_1.jpg",
+            "base_clean": 25.62,
+            "base_shadow": 58.24,
+            "alta_clean": 3.76,
+            "alta_shadow": 2.03,
+            "altb_clean": 3.48,
+            "altb_shadow": 2.1
+        },
+        {
+            "image": "Tomato___Early_blight_2.jpg",
+            "base_clean": 31.15,
+            "base_shadow": 75.63,
+            "alta_clean": 16.48,
+            "alta_shadow": 5.57,
+            "altb_clean": 12.2,
+            "altb_shadow": 1.71
+        },
+        {
+            "image": "Tomato___Late_blight_1.jpg",
+            "base_clean": 9.14,
+            "base_shadow": 17.02,
+            "alta_clean": 1.8,
+            "alta_shadow": 0.07,
+            "altb_clean": 0.78,
+            "altb_shadow": 0.0
+        },
+        {
+            "image": "Tomato___Late_blight_2.jpg",
+            "base_clean": 2.6,
+            "base_shadow": 10.56,
+            "alta_clean": 0.58,
+            "alta_shadow": 0.04,
+            "altb_clean": 0.07,
+            "altb_shadow": 0.0
+        },
+        {
+            "image": "Tomato___Bacterial_spot_1.jpg",
+            "base_clean": 15.5,
+            "base_shadow": 78.92,
+            "alta_clean": 2.25,
+            "alta_shadow": 1.85,
+            "altb_clean": 1.65,
+            "altb_shadow": 2.0
+        },
+        {
+            "image": "Tomato___Bacterial_spot_2.jpg",
+            "base_clean": 7.58,
+            "base_shadow": 72.32,
+            "alta_clean": 0.95,
+            "alta_shadow": 0.74,
+            "altb_clean": 0.33,
+            "altb_shadow": 0.3
+        },
+        {
+            "image": "Tomato___Septoria_leaf_spot_1.jpg",
+            "base_clean": 35.62,
+            "base_shadow": 58.67,
+            "alta_clean": 22.31,
+            "alta_shadow": 18.65,
+            "altb_clean": 17.26,
+            "altb_shadow": 13.06
+        },
+        {
+            "image": "Tomato___Septoria_leaf_spot_2.jpg",
+            "base_clean": 78.08,
+            "base_shadow": 74.85,
+            "alta_clean": 59.6,
+            "alta_shadow": 47.08,
+            "altb_clean": 58.27,
+            "altb_shadow": 59.32
+        },
+        {
+            "image": "Tomato___Target_Spot_1.jpg",
+            "base_clean": 8.75,
+            "base_shadow": 17.62,
+            "alta_clean": 0.43,
+            "alta_shadow": 0.08,
+            "altb_clean": 0.63,
+            "altb_shadow": 0.35
+        },
+        {
+            "image": "Tomato___Target_Spot_2.jpg",
+            "base_clean": 22.44,
+            "base_shadow": 82.76,
+            "alta_clean": 7.09,
+            "alta_shadow": 4.71,
+            "altb_clean": 5.15,
+            "altb_shadow": 4.47
+        }
+    ]
+}
